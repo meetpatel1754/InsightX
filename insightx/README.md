@@ -110,35 +110,6 @@ InsightX/
 │
 └── requirements.txt
 ```
-
-## ⚙️ Installation
-
-### Step 1: Clone the repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### Step 2: Open the project folder
-
-```bash
-cd InsightX
-```
-
-### Step 3: Install dependencies
-
-```bash
-pip install streamlit pandas numpy plotly openpyxl
-```
-
-### Step 4: Run the application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your default web browser.
-
 ## 🎯 Project Objective
 
 The main objective of InsightX is to develop a simple and user-friendly data analytics platform that combines data preprocessing, exploratory data analysis, and visualization in one application.
